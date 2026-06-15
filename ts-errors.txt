@@ -1,0 +1,23 @@
+﻿src/components/Select.tsx(4,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/navigation/AppNavigator.tsx(6,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/screens/calculators/CGPAScreen.tsx(9,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/screens/calculators/SGPAScreen.tsx(10,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/screens/home/HomeScreen.tsx(8,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/screens/home/HomeScreen.tsx(65,23): error TS2322: Type '({ padding: number; borderRadius: number; marginBottom: number; } | { backgroundColor: string; })[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends { padding: number; borderRadius: number; marginBottom: number; } | { backgroundColor: string; }>(predicate: (value: { padding: number; borderRadius: number; marginBottom: number; } | { backgroundColor: string; }, index: number, array: ({ ...; } | { ...; })[]) => value is S, thisArg?: any): S[]; (predica...' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+src/screens/home/HomeScreen.tsx(77,27): error TS2322: Type '({ padding: number; alignItems: "flex-start"; } | { flex: number; marginRight: number; })[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends { padding: number; alignItems: "flex-start"; } | { flex: number; marginRight: number; }>(predicate: (value: { padding: number; alignItems: "flex-start"; } | { flex: number; marginRight: number; }, index: number, array: ({ ...; } | { ...; })[]) => value is S, thisArg?: any): S[]; (predicate: (value: { .....' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+src/screens/home/HomeScreen.tsx(85,27): error TS2322: Type '({ padding: number; alignItems: "flex-start"; } | { flex: number; marginLeft: number; })[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends { padding: number; alignItems: "flex-start"; } | { flex: number; marginLeft: number; }>(predicate: (value: { padding: number; alignItems: "flex-start"; } | { flex: number; marginLeft: number; }, index: number, array: ({ ...; } | { ...; })[]) => value is S, thisArg?: any): S[]; (predicate: (value: { ...;...' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+src/screens/settings/SettingsScreen.tsx(8,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/screens/settings/SettingsScreen.tsx(103,23): error TS2322: Type '(false | { padding: number; marginBottom: number; } | { opacity: number; })[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends false | { padding: number; marginBottom: number; } | { opacity: number; }>(predicate: (value: false | { padding: number; marginBottom: number; } | { opacity: number; }, index: number, array: (false | { ...; } | { ...; })[]) => value is S, thisArg?: any): S[]; (predicate: (value: false | ... 1 more ... |...' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+src/screens/settings/SettingsScreen.tsx(139,23): error TS2322: Type '({ padding: number; marginBottom: number; } | { borderColor: string; borderWidth: number; })[]' is not assignable to type 'ViewStyle'.
+  Types of property 'filter' are incompatible.
+    Type '{ <S extends { padding: number; marginBottom: number; } | { borderColor: string; borderWidth: number; }>(predicate: (value: { padding: number; marginBottom: number; } | { borderColor: string; borderWidth: number; }, index: number, array: ({ ...; } | { ...; })[]) => value is S, thisArg?: any): S[]; (predicate: (value...' is not assignable to type 'string | readonly FilterFunction[] | undefined'.
+src/screens/trackers/InternshipScreen.tsx(9,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/screens/trackers/PlacementScreen.tsx(9,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
