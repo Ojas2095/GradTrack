@@ -1,2 +1,0 @@
-src/screens/settings/SettingsScreen.tsx(239,38): error TS2304: Cannot find name 'TouchableOpacity'.
-src/screens/settings/SettingsScreen.tsx(257,39): error TS2304: Cannot find name 'TouchableOpacity'.
